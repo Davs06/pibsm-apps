@@ -25,10 +25,22 @@
                 </h1>
                 <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Preencha os dados para gerar a versão atualizada.</p>
             </div>
-            <a href="/logout" class="inline-flex items-center gap-2 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 hover:bg-red-200 dark:hover:bg-red-900/50 px-4 py-2 rounded-lg font-bold text-sm transition-colors border border-red-200 dark:border-red-800">
-                <i data-lucide="log-out" class="w-4 h-4"></i>
-                Sair
-            </a>
+            <div class="flex flex-wrap items-center gap-2">
+                <a href="/print?lang=pt" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 bg-dark hover:bg-slate-800 text-white px-4 py-2 rounded-lg font-bold text-sm transition-colors shadow-sm">
+                    <i data-lucide="printer" class="w-4 h-4 text-gold"></i>
+                    <span>Imprimir (PT)</span>
+                </a>
+                <a href="/print?lang=en" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 bg-gold hover:bg-yellow-500 text-dark px-4 py-2 rounded-lg font-bold text-sm transition-colors border border-gold shadow-sm">
+                    <i data-lucide="printer" class="w-4 h-4"></i>
+                    <span>Imprimir (EN)</span>
+                </a>
+                <a href="/logout" class="inline-flex items-center gap-2 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 hover:bg-red-200 dark:hover:bg-red-900/50 px-4 py-2 rounded-lg font-bold text-sm transition-colors border border-red-200 dark:border-red-800">
+                    <i data-lucide="log-out" class="w-4 h-4"></i>
+                    Sair
+                </a>
+            </div>
         </div>
 
         <main class="w-full max-w-4xl mx-auto p-4 md:p-6 lg:p-8 relative z-10">
